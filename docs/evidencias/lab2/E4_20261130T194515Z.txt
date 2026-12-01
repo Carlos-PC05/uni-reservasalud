@@ -1,0 +1,8 @@
+== EVIDENCIA E4 · alumno=E052 · repo=Carlos-PC05/uni-reservasalud · rama=docs/bitacora-sesion-1 · commit=e3f7dd6 · hora=2026-11-30T19:45:15Z
+== QUÉ DEMUESTRA: Línea base de SonarQube Cloud en main
+== ORDEN: curl -s
+
+curl: (2) no URL specified
+curl: try 'curl --help' for more information
+
+== CÓDIGO DE SALIDA: 2
