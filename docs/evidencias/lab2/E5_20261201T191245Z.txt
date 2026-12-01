@@ -1,0 +1,26 @@
+== EVIDENCIA E5 · alumno=E052 · repo=Carlos-PC05/uni-reservasalud · rama=docs/bitacora-sesion-1 · commit=e3f7dd6 · hora=2026-12-01T19:12:45Z
+== QUÉ DEMUESTRA: Hotspots y bus factor del historial; V(G) con Ruff
+== ORDEN: bash -c git log --format= --name-only | grep -v '^$' | sort | uniq -c | sort -rn | head -8; git shortlog -sn HEAD --src/citas_api/servicio_citas.py; ruff check src --select C901 --config 'lint.mccabe.max-complexity=1' --output-format concise
+
+     10 src/citas_api/servicio_citas.py
+      3 src/citas_api/main.py
+      2 requirements.txt
+      2 requirements.in
+      1 tests/__init__.py
+      1 tests/caracterizacion/test_ejemplo_reservar.py
+      1 tests/caracterizacion/__init__.py
+      1 tests/caracterizacion/conftest.py
+error: unknown option `(null)'
+usage: git shortlog [<options>] [<revision-range>] [[--] <path>...]
+   or: git log --pretty=short | git shortlog [<options>]
+
+    -c, --[no-]committer  group by committer rather than author
+    -n, --[no-]numbered   sort output according to the number of commits per author
+    -s, --[no-]summary    suppress commit descriptions, only provides commit count
+    -e, --[no-]email      show the email address of each author
+    -w[<w>[,<i1>[,<i2>]]] linewrap output
+    --[no-]group <field>  group by field
+
+bash: line 1: ruff: command not found
+
+== CÓDIGO DE SALIDA: 127
