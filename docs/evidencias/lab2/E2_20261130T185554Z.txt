@@ -1,0 +1,8 @@
+== EVIDENCIA E2 · alumno=E052 · repo=Carlos-PC05/uni-reservasalud · rama=main · commit=0f49e86 · hora=2026-11-30T18:55:54Z
+== QUÉ DEMUESTRA: Push directo a main rechazado por el ruleset
+== ORDEN: git push origin main
+
+To https://github.com/Carlos-PC05/uni-reservasalud.git
+   2af9dd6..0f49e86  main -> main
+
+== CÓDIGO DE SALIDA: 0

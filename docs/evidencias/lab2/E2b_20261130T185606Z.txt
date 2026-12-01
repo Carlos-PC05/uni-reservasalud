@@ -1,0 +1,6 @@
+== EVIDENCIA E2b · alumno=E052 · repo=Carlos-PC05/uni-reservasalud · rama=main · commit=0f49e86 · hora=2026-11-30T18:56:06Z
+== QUÉ DEMUESTRA: Ruleset activo en el repositorio
+== ORDEN: gh api repos/{owner}/{repo}/rulesets
+
+[{"id":28417566,"name":"main protegida","target":"branch","source_type":"Repository","source":"Carlos-PC05/uni-reservasalud","enforcement":"active","node_id":"RRS_lACqUmVwb3NpdG9yec5YHLrUzgGxnh4","_links":{"self":{"href":"https://api.github.com/repos/Carlos-PC05/uni-reservasalud/rulesets/28417566"},"html":{"href":"https://github.com/Carlos-PC05/uni-reservasalud/rules/28417566"}},"created_at":"2026-11-30T19:52:18.651+01:00","updated_at":"2026-11-30T19:52:18.682+01:00"}]
+== CÓDIGO DE SALIDA: 0
