@@ -179,8 +179,9 @@ class ServicioCitas:
             filas = conn.execute(
                 text(
                     "SELECT id, profesional_id, especialidad, inicio, fin, estado FROM citas"
-                    f" WHERE telefono = '{tel}' ORDER BY inicio"
-                )
+                    " WHERE telefono = :telefono ORDER BY inicio"
+                ),
+                {"telefono": tel},
             ).all()
             resultado = []
             for f in filas:
