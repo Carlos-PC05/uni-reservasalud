@@ -1,0 +1,7 @@
+== EVIDENCIA E15 · alumno=E052 · repo=Carlos-PC05/uni-reservasalud · rama=docs/evidencia-e15 · commit=8d2b9f8 · hora=2026-12-02T19:47:23Z
+== QUÉ DEMUESTRA: Release v1.0.0 con notas y paquete de evidencias
+== ORDEN: gh release view v1.0.0 --json tagName,url,assets
+
+{"assets":[{"apiUrl":"https://api.github.com/repos/Carlos-PC05/uni-reservasalud/releases/assets/823800576","contentType":"application/x-gtar","createdAt":"2026-12-02T19:47:07Z","digest":"sha256:c428fc30b9b93f61a7506413cd97b27edc47050a964ebdea666d68fc407e9e1a","downloadCount":0,"id":"RA_kwDOWBy61M4xGjMA","label":"","name":"evidencias-lab2-E052.tar.gz","size":9655,"state":"uploaded","updatedAt":"2026-12-02T19:47:07Z","url":"https://github.com/Carlos-PC05/uni-reservasalud/releases/download/v1.0.0/evidencias-lab2-E052.tar.gz"},{"apiUrl":"https://api.github.com/repos/Carlos-PC05/uni-reservasalud/releases/assets/823800575","contentType":"application/octet-stream","createdAt":"2026-12-02T19:47:07Z","digest":"sha256:452bbe648d8e26e9e7494e0697b77075ce27971bc5c5124ede5bce477f76585f","downloadCount":0,"id":"RA_kwDOWBy61M4xGjL_","label":"","name":"evidencias-lab2-E052.tar.gz.sha256","size":94,"state":"uploaded","updatedAt":"2026-12-02T19:47:07Z","url":"https://github.com/Carlos-PC05/uni-reservasalud/releases/download/v1.0.0/evidencias-lab2-E052.tar.gz.sha256"}],"tagName":"v1.0.0","url":"https://github.com/Carlos-PC05/uni-reservasalud/releases/tag/v1.0.0"}
+
+== CÓDIGO DE SALIDA: 0
