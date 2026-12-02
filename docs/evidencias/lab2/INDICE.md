@@ -26,3 +26,4 @@
 | E7b | Historial parametrizado en la arquitectura hexagonal: prueba de seguridad en verde | [E7b_20261202T183650Z.txt](E7b_20261202T183650Z.txt) | `2c1b7ad` |  |
 | E12a | G0: Gitleaks bloquea un token simulado | [E12a_20261202T182027Z.txt](E12a_20261202T182027Z.txt) | `fea5418` |  |
 | E8 | Revisión estructural de la IA | [E8_revision-ia.md](E8_revision-ia.md) | `f9877c6` |  |
+| E7a | Prueba de inyección SQL en rojo antes de corregir | [E7a_20261202T192433Z.txt](E7a_20261202T192433Z.txt) | `65a4335` |  |
