@@ -1,0 +1,2 @@
+# sonar.projectKey identifica el proyecto. La credencial de Sonar se pasa mediante SONAR_TOKEN.
+sonar-project.properties:generic-api-key:3

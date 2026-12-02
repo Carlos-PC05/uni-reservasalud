@@ -1,0 +1,23 @@
+== EVIDENCIA E13a · alumno=E052 · repo=Carlos-PC05/uni-reservasalud · rama=ci/gates-g0-g2 · commit=11a9c07 · hora=2026-12-02T18:06:27Z
+== QUÉ DEMUESTRA: G1 en rojo: Trivy bloquea la CVE de python-multipart
+== ORDEN: bash -c gh run view  --log-failed | grep -E 'CVE-|Total:'; gh pr checks
+
+run or job ID required when not running interactively
+
+Usage:  gh run view [<run-id>] [flags]
+
+Flags:
+  -a, --attempt uint               The attempt number of the workflow run
+      --exit-status[=true|false]   Exit with non-zero status if run failed
+  -j, --job string                 View a specific job ID from a run
+  -q, --jq expression              Filter JSON output using a jq expression
+      --json fields                Output JSON with the specified fields
+      --log[=true|false]           View full log for either a run or specific job
+      --log-failed[=true|false]    View the log for any failed steps in a run or specific job
+  -t, --template string            Format JSON output using a Go template; see "gh help formatting"
+  -v, --verbose[=true|false]       Show job steps
+  -w, --web[=true|false]           Open run in the browser
+  
+no checks reported on the 'ci/gates-g0-g2' branch
+
+== CÓDIGO DE SALIDA: 1
