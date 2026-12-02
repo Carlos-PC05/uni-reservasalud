@@ -1,0 +1,30 @@
+== EVIDENCIA E10b · alumno=E052 · repo=Carlos-PC05/uni-reservasalud · rama=test/unitarias-dobles · commit=37d7b19 · hora=2026-12-02T17:01:57Z
+== QUÉ DEMUESTRA: Pruebas unitarias en verde con Docker parado
+== ORDEN: bash -c docker ps --format "{{.Names}}"; pytest -m "not caracterizacion" -v
+
+============================= test session starts ==============================
+platform linux -- Python 3.15.2, pytest-9.2.0, pluggy-1.7.0 -- /home/carlos/Universidad/1Cuatri/Calidad/reservasalud/.venv/bin/python3
+cachedir: .pytest_cache
+rootdir: /home/carlos/Universidad/1Cuatri/Calidad/reservasalud
+configfile: pyproject.toml
+testpaths: tests
+plugins: platformdirs-4.14.9, anyio-4.16.0, cov-7.1.0
+collecting ... collected 44 items / 31 deselected / 13 selected
+
+tests/unit/test_api.py::test_api_traduce_cita_no_encontrada_a_404 PASSED [  7%]
+tests/unit/test_api.py::test_api_traduce_datos_no_validos_a_422 PASSED   [ 15%]
+tests/unit/test_api.py::test_api_traduce_sin_disponibilidad_a_409 PASSED [ 23%]
+tests/unit/test_api.py::test_api_flujo_basico_sin_docker PASSED          [ 30%]
+tests/unit/test_casos_de_uso.py::test_reserva_asigna_primer_profesional_libre_y_notifica PASSED [ 38%]
+tests/unit/test_casos_de_uso.py::test_segunda_reserva_a_la_misma_hora_va_al_siguiente PASSED [ 46%]
+tests/unit/test_casos_de_uso.py::test_sin_profesionales_libres_lanza_sin_disponibilidad_y_no_envia_sms PASSED [ 53%]
+tests/unit/test_casos_de_uso.py::test_cancelar_cita_inexistente_lanza_cita_no_encontrada PASSED [ 61%]
+tests/unit/test_casos_de_uso.py::test_cancelar_cita_pasada_lanza_operacion_no_permitida PASSED [ 69%]
+tests/unit/test_casos_de_uso.py::test_cancelar_con_24h_o_mas_de_antelacion_se_permite[24h01m] PASSED [ 76%]
+tests/unit/test_casos_de_uso.py::test_cancelar_con_24h_o_mas_de_antelacion_se_permite[24h00m-exactas] PASSED [ 84%]
+tests/unit/test_casos_de_uso.py::test_cancelar_con_23h59m_de_antelacion_se_rechaza PASSED [ 92%]
+tests/unit/test_casos_de_uso.py::test_consultar_historial_normaliza_espacios PASSED [100%]
+
+====================== 13 passed, 31 deselected in 0.61s =======================
+
+== CÓDIGO DE SALIDA: 0
