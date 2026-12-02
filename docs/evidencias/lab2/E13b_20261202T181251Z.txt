@@ -1,0 +1,7 @@
+== EVIDENCIA E13b · alumno=E052 · repo=Carlos-PC05/uni-reservasalud · rama=ci/gates-g0-g2 · commit=c291c04 · hora=2026-12-02T18:12:51Z
+== QUÉ DEMUESTRA: G1 y G2 en verde: cuatro checks superados
+== ORDEN: gh pr checks
+
+no checks reported on the 'ci/gates-g0-g2' branch
+
+== CÓDIGO DE SALIDA: 1
