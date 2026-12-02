@@ -63,12 +63,12 @@ Se completa en Lab 5. RC-5 recoge el borrador de disponibilidad.
 | G0 · Implantado localmente | Higiene, estilo, secretos y arquitectura en pre-commit | 0 fallos en los hooks aplicables | Hard. Impide el commit local | Autor | `.pre-commit-config.yaml`, `.gitleaksignore`, E12a y E12b |
 | G1 · Implantado en CI | Build, Ruff, Import Linter, pytest, SAST Semgrep y SCA Trivy | 100 % de pruebas pasan, 0 errores de estilo, contratos rotos o hallazgos bloqueantes de Semgrep, y 0 CVE altas o críticas con corrección disponible detectadas por Trivy | Hard. Falla el job correspondiente | Autor y revisor | `.github/workflows/calidad.yml`, `.semgrep/`, artefacto `cobertura`, E13a y E13b |
 | G2 · Implantado en CI | Quality Gate Sonar way de SonarQube Cloud sobre código nuevo | Veredicto OK del perfil configurado. La guía fija como referencia ≥ 80 % de cobertura, ≤ 3 % de duplicación y 100 % de hotspots revisados | Hard. Falla el job si el quality gate falla | Autor y revisor | `sonar-project.properties`, job «G2 · SonarQube Cloud (Sonar way)», E13b |
-| G3 · Implantado como política de revisión | Aprobación de un propietario distinto del autor | ≥ 1 aprobación válida de Code Owner y checks obligatorios en verde | Hard previsto en el ruleset de `main`. El bloqueo depende de que esté activo | Revisor y Tech Lead | `.github/CODEOWNERS`, configuración del ruleset y evidencias E14 del intento de fusión sin aprobación y del estado de revisión |
+| G3 · Implantado en configuración | Revisión de un propietario distinto del autor | ≥ 1 aprobación válida de Code Owner. G1 y G2 en verde según la Definition of Done | Hard cuando el ruleset aplica a la rama | Revisor y Tech Lead | `.github/CODEOWNERS`, ruleset «main protegida» y evidencia E14 pendiente |
 | G4 · Planificado, Lab 4 | Seguridad y trazabilidad del artefacto de release | Borrador. SBOM publicada, artefacto verificable y 0 vulnerabilidades críticas o altas bloqueantes | Hard. Detener la publicación ante incumplimiento | Autor y Tech Lead | SBOM, escaneo y ejecución de release |
 | G5 · Planificado, Lab 3 | Eficacia de las pruebas por mutación en reglas de dominio | Borrador. ≥ 70 % de mutantes eliminados en el alcance acordado | Soft inicialmente. Abrir issue para revisar mutantes supervivientes | Autor y revisor | Informe de mutación y issue de seguimiento |
 | G6 · Planificado, Lab 5 | Disponibilidad y consumo del presupuesto de error | Borrador. SLO de RC-5. Un 0,1 % de comprobaciones fallidas agota el presupuesto de 30 días | Soft. Avisar y priorizar el trabajo de fiabilidad | Tech Lead y autor | Panel de SLI, alerta y registro de incidentes |
 
-En la comprobación de esta revisión, GitHub devolvió `protected: false` y ninguna regla activa para `main`. G3 cuenta con CODEOWNERS, pero falta verificar el bloqueo efectivo de fusión y guardar E14 con el ruleset activo.
+El ruleset «main protegida» figura activo y exige una aprobación de Code Owner, pero su selector de ramas está vacío y GitHub no devuelve reglas efectivas para `main`. El bloqueo de G3 sigue pendiente de verificar con E14 una vez que el ruleset apunte a `main`.
 
 ## 8. Seguridad y cadena de suministro · Lab 2 y Lab 4
 
@@ -89,8 +89,9 @@ Gitleaks detecta secretos en pre-commit. Semgrep analiza el código en CI y Triv
 | Frecuencia de cambios del hotspot | 10 cambios en `servicio_citas.py` frente a 3 en `main.py` en `e3f7dd6` | Archivo heredado retirado. Pendiente recalcular sobre las capas nuevas con una ventana comparable |
 | Puntuación de hotspot | 240 en `servicio_citas.py` frente a 15 en `main.py`, cálculo de la guía | Pendiente medir |
 | Concentración de cambios | Marta Ruiz 8/10 (80 %) y Óscar Lema 2/10 (20 %) en `servicio_citas.py` | Pendiente medir por módulo |
-| V(G) de los flujos principales | Reservar 13, cancelar 5 e historial 2, medidos con Ruff sobre `e3f7dd6` | Pendiente medir con Ruff sobre la versión etiquetada |
-| SonarQube Cloud · vulnerabilidades, hotspots, duplicación y deuda | La captura inicial E4 no devolvió métricas. La captura posterior del proyecto registró 7 vulnerabilidades, 0 hotspots, 0,0 % de duplicación y 89 min de deuda (0,7 %) | Pendiente medir sobre la versión etiquetada |
+| V(G) máxima | 13 en `reservar` sobre `e3f7dd6`. Cancelar tenía 5 e historial 2 | 8 en `validar_solicitud` (`dominio/modelos.py`), medido con Ruff C901 sobre `3690606` |
+| Total de pruebas | Pendiente en la Parte C | 44 recogidas por pytest (31 de caracterización y 13 unitarias) |
+| SonarQube Cloud · vulnerabilidades, hotspots, duplicación y deuda | La captura inicial E4 no devolvió métricas. La captura posterior del proyecto registró 7 vulnerabilidades, 0 hotspots, 0,0 % de duplicación y 89 min de deuda (0,7 %) | Último análisis publicado de `main` consultado el 2026-12-02. 1 vulnerabilidad y ratio de deuda del 0,0 %. Hotspots, duplicación y minutos de deuda pendientes de registrar |
 | Duración de las suites por prueba | Pendiente en la Parte C | Referencia posterior al refactor en E10a. Caracterización 31 pruebas a 4.641,1 ms/prueba. Unitarias 13 pruebas a 6,4 ms/prueba |
 | Cobertura de líneas y ramas | Pendiente de una captura comparable | Pendiente registrar desde el artefacto `cobertura` de G1 |
 
