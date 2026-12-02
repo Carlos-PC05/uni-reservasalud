@@ -1,0 +1,9 @@
+== EVIDENCIA E7a · alumno=E052 · repo=Carlos-PC05/uni-reservasalud · rama=docs/evidencias-parte-e · commit=017cd8a · hora=2026-12-02T14:40:51Z
+== QUÉ DEMUESTRA: Prueba de inyección SQL en rojo antes de corregir
+== ORDEN: pytest -m
+
+ERROR: usage: pytest [options] [file_or_dir] [file_or_dir] [...]
+pytest: error: argument -m: expected one argument
+
+
+== CÓDIGO DE SALIDA: 4

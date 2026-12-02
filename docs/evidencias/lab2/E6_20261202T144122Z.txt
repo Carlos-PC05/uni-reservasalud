@@ -1,0 +1,20 @@
+== EVIDENCIA E6 · alumno=E052 · repo=Carlos-PC05/uni-reservasalud · rama=docs/evidencias-parte-e · commit=017cd8a · hora=2026-12-02T14:41:22Z
+== QUÉ DEMUESTRA: Suite de caracterización completa en verde
+== ORDEN: pytest -m caracterizacion
+
+============================= test session starts ==============================
+platform linux -- Python 3.15.2, pytest-9.2.0, pluggy-1.7.0
+rootdir: /home/carlos/Universidad/1Cuatri/Calidad/reservasalud
+configfile: pyproject.toml
+testpaths: tests
+plugins: platformdirs-4.14.9, anyio-4.16.0, cov-7.1.0
+collected 31 items
+
+tests/caracterizacion/test_cancelar_historial.py 
+
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! KeyboardInterrupt !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+/home/carlos/.local/share/mise/installs/python/3.15.2/lib/python3.15/threading.py:363: KeyboardInterrupt
+(to show a full traceback on KeyboardInterrupt use --full-trace)
+============================ no tests ran in 5.60s =============================
+
+== CÓDIGO DE SALIDA: 2

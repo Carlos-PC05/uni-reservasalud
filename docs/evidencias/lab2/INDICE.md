@@ -10,3 +10,6 @@
 | E5 | Hotspots y bus factor del historial; V(G) con Ruff | [E5_20261201T191245Z.txt](E5_20261201T191245Z.txt) | `e3f7dd6` |  |
 | E7a | Prueba de inyección SQL en rojo antes de corregir | [E7a_20261202T143439Z.txt](E7a_20261202T143439Z.txt) | `9d788ab` |  |
 | E6 | Suite de caracterización completa en verde | [E6_20261202T143457Z.txt](E6_20261202T143457Z.txt) | `9d788ab` |  |
+| E7a | Prueba de inyección SQL en rojo antes de corregir | [E7a_20261202T144051Z.txt](E7a_20261202T144051Z.txt) | `017cd8a` |  |
+| E6 | Suite de caracterización completa en verde | [E6_20261202T144122Z.txt](E6_20261202T144122Z.txt) | `017cd8a` |  |
+| E6 | Suite de caracterización completa en verde | [E6_20261202T144131Z.txt](E6_20261202T144131Z.txt) | `017cd8a` |  |
