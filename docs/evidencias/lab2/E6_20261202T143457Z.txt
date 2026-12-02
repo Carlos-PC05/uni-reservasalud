@@ -1,0 +1,19 @@
+== EVIDENCIA E6 · alumno=E052 · repo=Carlos-PC05/uni-reservasalud · rama=fix/historial-parametrizado · commit=9d788ab · hora=2026-12-02T14:34:57Z
+== QUÉ DEMUESTRA: Suite de caracterización completa en verde
+== ORDEN: pytest -m caracterizacion -v
+
+============================= test session starts ==============================
+platform linux -- Python 3.15.2, pytest-9.2.0, pluggy-1.7.0 -- /home/carlos/Universidad/1Cuatri/Calidad/reservasalud/.venv/bin/python3
+cachedir: .pytest_cache
+rootdir: /home/carlos/Universidad/1Cuatri/Calidad/reservasalud
+configfile: pyproject.toml
+testpaths: tests
+plugins: platformdirs-4.14.9, anyio-4.16.0, cov-7.1.0
+collecting ... collected 2 items
+
+tests/caracterizacion/test_ejemplo_reservar.py::test_reservar_dermatologia_asigna_primer_profesional_y_envia_sms PASSED [ 50%]
+tests/caracterizacion/test_seguridad.py::test_historial_no_es_vulnerable_a_inyeccion_sql PASSED [100%]
+
+============================== 2 passed in 10.49s ==============================
+
+== CÓDIGO DE SALIDA: 0
