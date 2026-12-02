@@ -1,32 +1,32 @@
 """Puertos: lo que el dominio NECESITA del exterior, expresado como interfaces.
 
-    Un Protocol de Python es un contrato estructural: cualquier clase con estos métodos
-    lo cumple, sin heredar de nada (tipado «pato» comprobable por herramientas).
-    """
+Un Protocol de Python es un contrato estructural: cualquier clase con estos métodos
+lo cumple, sin heredar de nada (tipado «pato» comprobable por herramientas).
+"""
 
-    from datetime import datetime
-    from typing import Protocol
+from datetime import datetime
+from typing import Protocol
 
-    from citas_api.dominio.modelos import Cita, Profesional
-
-
-    class RepositorioCitas(Protocol):
-        def profesionales_de(self, especialidad: str) -> list[Profesional]: ...
-
-        def citas_activas_de(self, profesional_id: int) -> list[Cita]: ...
-
-        def guardar(self, cita: Cita) -> Cita: ...
-
-        def obtener(self, cita_id: int) -> Cita | None: ...
-
-        def actualizar(self, cita: Cita) -> None: ...
-
-        def historial(self, telefono: str) -> list[Cita]: ...
+from citas_api.dominio.modelos import Cita, Profesional
 
 
-    class Notificador(Protocol):
-        def enviar(self, telefono: str, asunto: str, texto: str) -> None: ...
+class RepositorioCitas(Protocol):
+    def profesionales_de(self, especialidad: str) -> list[Profesional]: ...
+
+    def citas_activas_de(self, profesional_id: int) -> list[Cita]: ...
+
+    def guardar(self, cita: Cita) -> Cita: ...
+
+    def obtener(self, cita_id: int) -> Cita | None: ...
+
+    def actualizar(self, cita: Cita) -> None: ...
+
+    def historial(self, telefono: str) -> list[Cita]: ...
 
 
-    class Reloj(Protocol):
-        def ahora(self) -> datetime: ...
+class Notificador(Protocol):
+    def enviar(self, telefono: str, asunto: str, texto: str) -> None: ...
+
+
+class Reloj(Protocol):
+    def ahora(self) -> datetime: ...
