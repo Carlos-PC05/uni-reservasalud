@@ -20,3 +20,9 @@
 | E11b | Tres contratos de arquitectura cumplidos | [E11b_20261202T170934Z.txt](E11b_20261202T170934Z.txt) | `621e427` |  |
 | E13a | G1 en rojo: Trivy bloquea la CVE de python-multipart | [E13a_20261202T180627Z.txt](E13a_20261202T180627Z.txt) | `11a9c07` |  |
 | E13b | G1 y G2 en verde: cuatro checks superados | [E13b_20261202T181251Z.txt](E13b_20261202T181251Z.txt) | `c291c04` |  |
+| E13b | G1 y G2 en verde: cuatro checks superados | [E13b_20261202T183401Z.txt](E13b_20261202T183401Z.txt) | `2c1b7ad` |  |
+| E12b | G0: import-linter bloquea un import prohibido | [E12b_20261202T183438Z.txt](E12b_20261202T183438Z.txt) | `2c1b7ad` |  |
+| E4 | Línea base de SonarQube Cloud en main | [E4_20261202T183515Z.txt](E4_20261202T183515Z.txt) | `2c1b7ad` |  |
+| E7b | Historial parametrizado en la arquitectura hexagonal: prueba de seguridad en verde | [E7b_20261202T183650Z.txt](E7b_20261202T183650Z.txt) | `2c1b7ad` |  |
+| E12a | G0: Gitleaks bloquea un token simulado | [E12a_20261202T182027Z.txt](E12a_20261202T182027Z.txt) | `fea5418` |  |
+| E8 | Revisión estructural de la IA | [E8_revision-ia.md](E8_revision-ia.md) | `f9877c6` |  |
